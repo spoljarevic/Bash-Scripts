@@ -1,0 +1,6 @@
+# Editor/backup leftovers
+*.bak
+
+# Claude Code
+CLAUDE.md
+.claude/settings.local.json
